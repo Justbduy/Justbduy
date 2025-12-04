@@ -4,10 +4,10 @@
 </div> -->
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=34&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hi+there!+👋;I'm+Ho+Quoc+Huy;Software+Engineer;Front-end+Developer" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=34&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hi+there!+👋;I'm+Bui+Bao+Duy;Software+Engineer;Front-end+Developer" />
 </h1>
 
-<h3 align="center">IT junior @ Ho Chi Minh City Open University</h3>
+<h3 align="center">IT junior @ FPT POLITECHNIC</h3>
 
 <br/>
 
